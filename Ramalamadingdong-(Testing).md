@@ -15,6 +15,3 @@
 | Dong          | Ding          | Want    |
 | ...           | Dong          | Pancakes|
 
-
-Perdona Dani, había dormido muy poco y estaba un poco perdido. Si te sirve esto para ver que lo he entendido y practicado un poco, perfecto. Pero si quieres algo más elaborado, no dudes en pedírmelo, no tengo problema en hacerlo :)
-
