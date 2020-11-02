@@ -1,0 +1,1 @@
+King Slime is a pre-Hardmode boss. His appearance is that of a massive Blue Slime wearing a jeweled golden crown and has what appears to be a ninja inside of it.
